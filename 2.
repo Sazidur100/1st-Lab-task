@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main {
+int main() {
     celsius, fahrenheit;
 
     printf("Enter temperature in Celsius: ");
